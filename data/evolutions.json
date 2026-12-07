@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T18:52:59.132Z",
+  "updatedAt": "2026-12-07T18:56:36.295Z",
   "source": "https://clashofcritters.wiki.gg",
-  "lineCount": 55,
+  "lineCount": 60,
   "lines": [
     {
       "id": "Ashlarva",
@@ -190,6 +190,77 @@
           "image": "Newflamander.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Newflamander.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Newflamander",
+          "evolvesTo": null,
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "Budboo",
+      "type": "Grass",
+      "role": "DPS",
+      "rarity": "Purple",
+      "aura": null,
+      "stages": [
+        {
+          "name": "Budboo",
+          "rarity": "Purple",
+          "image": "Budboo.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Budboo.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Budboo",
+          "evolvesTo": "Snapshade",
+          "starsRequired": 6,
+          "trials": [
+            "Purchase any 10 buildings."
+          ],
+          "skills": [
+            {
+              "name": "Bud Venom",
+              "description": "Shoots a seed to deal single-target damage. Sometimes shoots a venomous seed to deal small AoE damage and inflict Poison.",
+              "types": [
+                "AoE"
+              ]
+            }
+          ],
+          "aura": null,
+          "description": "A mysterious little sprout that prefers to stay hidden in dark, secluded corners. Doesn't know how to say no and often gets dragged out by [[Buddi]] for a sunbath."
+        },
+        {
+          "name": "Snapshade",
+          "rarity": null,
+          "image": "Snapshade.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Snapshade.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Snapshade",
+          "evolvesTo": "Thornwisp",
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        },
+        {
+          "name": "Thornwisp",
+          "rarity": null,
+          "image": "Thornwisp.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Thornwisp.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Thornwisp",
+          "evolvesTo": "Chomperwraith",
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        },
+        {
+          "name": "Chomperwraith",
+          "rarity": null,
+          "image": "Chomperwraith.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Chomperwraith.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Chomperwraith",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
@@ -405,16 +476,24 @@
         },
         {
           "name": "Capypapa",
-          "rarity": null,
+          "rarity": "Purple",
           "image": "Capypapa.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Capypapa.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Capypapa",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
-          "skills": [],
+          "skills": [
+            {
+              "name": "Zesty Zinger",
+              "description": "Shoots a zesty bullet and peels an orange that heals allies",
+              "types": [
+                "Heal"
+              ]
+            }
+          ],
           "aura": null,
-          "description": null
+          "description": "What are humans always rushing around for? Capypapa hasn't the faintest idea, and the only things worth caring about are oranges and the next sunset."
         }
       ]
     },
@@ -707,7 +786,7 @@
       "type": "Water",
       "role": "DPS",
       "rarity": "Purple",
-      "aura": null,
+      "aura": "Water",
       "stages": [
         {
           "name": "Dewgrub",
@@ -760,16 +839,25 @@
         },
         {
           "name": "Morphanessa",
-          "rarity": null,
+          "rarity": "Rainbow",
           "image": "Morphanessa.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Morphanessa.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Morphanessa",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
-          "skills": [],
-          "aura": null,
-          "description": null
+          "skills": [
+            {
+              "name": "Rippling Shot",
+              "description": "Launches water bombs that inflict Slow and sometimes inflict Sleep. Attacks from adjacent allies can also inflict Slow and Sleep. Deals damage to enemies that wake from Sleep. Morphanessa carries Aura: Water, recovering HP for all allies whenever on the field.",
+              "types": [
+                "Slow",
+                "Heal"
+              ]
+            }
+          ],
+          "aura": "Water",
+          "description": "Morphanessa's wings call forth the soothing rain that cleanses all things, washing away the unpleasant dirt and grit so the world is as clear as a mirror. All that remains shall be a perfect reflection of that lovely shade of red."
         }
       ]
     },
@@ -1217,16 +1305,29 @@
         },
         {
           "name": "Galewether",
-          "rarity": null,
+          "rarity": "Red",
           "image": "Galewether.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Galewether.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Galewether",
           "evolvesTo": "Cosmoram",
-          "starsRequired": null,
-          "trials": [],
-          "skills": [],
+          "starsRequired": 36,
+          "trials": [
+            "Feed this Tatari to B quality.",
+            "Play Marathon Party (use boards x6000) or Fishing Contest (use Fishing Rod x6000).",
+            "Feed Galewether 60 Fluff Candies. Instant fluff boost!"
+          ],
+          "skills": [
+            {
+              "name": "Gale Storm",
+              "description": "Summons white clouds that continuously deal small AoE damage with lightning. White clouds will upgrade to dark clouds that inflict Paralysis. Fires lightning arcs to move clouds.",
+              "types": [
+                "AoE",
+                "Paralyze"
+              ]
+            }
+          ],
           "aura": null,
-          "description": null
+          "description": "Now when Galewether gets all heated up, it's a much bigger problem. Well, at least the scorched surroundings mean no one would come close to make small chat anymore."
         },
         {
           "name": "Cosmoram",
@@ -1442,6 +1543,76 @@
           "skills": [],
           "aura": null,
           "description": null
+        }
+      ]
+    },
+    {
+      "id": "Fumekit",
+      "type": "Fire",
+      "role": "DPS",
+      "rarity": null,
+      "aura": "Fire",
+      "stages": [
+        {
+          "name": "Fumekit",
+          "rarity": null,
+          "image": "Fumekit.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Fumekit.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Fumekit",
+          "evolvesTo": "Sulfunk",
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        },
+        {
+          "name": "Sulfunk",
+          "rarity": null,
+          "image": "Sulfunk.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Sulfunk.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Sulfunk",
+          "evolvesTo": "Magmusk",
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        },
+        {
+          "name": "Magmusk",
+          "rarity": null,
+          "image": "Magmusk.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Magmusk.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Magmusk",
+          "evolvesTo": "Blastniff",
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        },
+        {
+          "name": "Blastniff",
+          "rarity": "Rainbow",
+          "image": "Blastniff.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Blastniff.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Blastniff",
+          "evolvesTo": null,
+          "starsRequired": null,
+          "trials": [],
+          "skills": [
+            {
+              "name": "Exquisite Fumes",
+              "description": "Emits noxious fumes that continuously deal AoE damage. Fumes often spread and sometimes ignite to deal AoE damage. Blastniff carries Aura: Fire whenever on the field.",
+              "types": [
+                "AoE",
+                "ATK Boost"
+              ]
+            }
+          ],
+          "aura": "Fire",
+          "description": "The smallest movement could ignite Blastniff's fiery tail when excited. When that happens, get ready for a show complete with fire, smoke, and screams- explosions are an exquisite art, after all."
         }
       ]
     },
@@ -1685,16 +1856,31 @@
         },
         {
           "name": "Donscarab",
-          "rarity": null,
+          "rarity": "Red",
           "image": "Donscarab.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Donscarab.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Donscarab",
           "evolvesTo": "Beetleknight",
-          "starsRequired": null,
-          "trials": [],
-          "skills": [],
+          "starsRequired": 36,
+          "trials": [
+            "Feed this Tatari to B quality.",
+            "Shoot 45,000 pinballs.",
+            "Feed Donscarab 15 Bamboo Stews."
+          ],
+          "skills": [
+            {
+              "name": "Crime Crash",
+              "description": "Gains Invincibility and dashes forward, dealing AoE damage while inflicting Fragile and Knockback.",
+              "types": [
+                "Invincible",
+                "AoE",
+                "Fragile",
+                "Knockback"
+              ]
+            }
+          ],
           "aura": null,
-          "description": null
+          "description": "Donscarab's signature move is flicking opponents away with those reinforced front shells. Can't have Zobos blocking the light for the perfect pec flex."
         },
         {
           "name": "Beetleknight",
@@ -1797,6 +1983,78 @@
           "image": "Cratzar.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Cratzar.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Cratzar",
+          "evolvesTo": null,
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "Hootlet",
+      "type": "Grass",
+      "role": "Support",
+      "rarity": "Purple",
+      "aura": null,
+      "stages": [
+        {
+          "name": "Hootlet",
+          "rarity": "Purple",
+          "image": "Hootlet.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Hootlet.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Hootlet",
+          "evolvesTo": "Tikowl",
+          "starsRequired": 6,
+          "trials": [
+            "Log in for 2 days in a row."
+          ],
+          "skills": [
+            {
+              "name": "Dawn Call",
+              "description": "Creates an AoE terrain in front. Enemies in the terrain take damage and are inflicted with stackable Slowdown.",
+              "types": [
+                "AoE",
+                "Slow"
+              ]
+            }
+          ],
+          "aura": null,
+          "description": "Hootlet believes in time magic and the tail pendulum is a most cherished treasure. Now watch and listen closely... er, was that time magic or sleep magic?"
+        },
+        {
+          "name": "Tikowl",
+          "rarity": null,
+          "image": "Tikowl.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Tikowl.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Tikowl",
+          "evolvesTo": "Chronerva",
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        },
+        {
+          "name": "Chronerva",
+          "rarity": null,
+          "image": "Chronerva.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Chronerva.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Chronerva",
+          "evolvesTo": "Hypnostrix",
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        },
+        {
+          "name": "Hypnostrix",
+          "rarity": null,
+          "image": "Hypnostrix.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Hypnostrix.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Hypnostrix",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
@@ -2188,7 +2446,7 @@
       "type": "Water",
       "role": "DPS",
       "rarity": null,
-      "aura": null,
+      "aura": "Water",
       "stages": [
         {
           "name": "Lullelly",
@@ -2257,16 +2515,25 @@
         },
         {
           "name": "Somnrayna",
-          "rarity": null,
-          "image": "Somnrayna.png",
-          "imageUrl": "https://clashofcritters.wiki.gg/images/Somnrayna.png",
+          "rarity": "Rainbow",
+          "image": "Somnrayna-4.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Somnrayna-4.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Somnrayna",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
-          "skills": [],
-          "aura": null,
-          "description": null
+          "skills": [
+            {
+              "name": "Draining Blast",
+              "description": "Launches a water orb to deal AoE damage. Within a large area, drains HP from healthy allies to boost orb damage and heal allies with low HP. Occasionally launches a powerful attack. Somnrayna carries Aura: Water, recovering HP for all allies whenever on the field.",
+              "types": [
+                "AoE",
+                "Heal"
+              ]
+            }
+          ],
+          "aura": "Water",
+          "description": "Now has the control of the subconscious deep. If you found yourself transformed into a clump of seaweed last night, fear not--Somnrayna just wanted a bit more greenery!"
         }
       ]
     },
@@ -2598,21 +2865,32 @@
       "id": "Pyroprawn",
       "type": "Fire",
       "role": "DPS",
-      "rarity": null,
-      "aura": null,
+      "rarity": "Gold",
+      "aura": "Fire",
       "stages": [
         {
           "name": "Pyroprawn",
-          "rarity": null,
+          "rarity": "Gold",
           "image": "Pyroprawn.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Pyroprawn.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Pyroprawn",
           "evolvesTo": "Pyroclobster",
-          "starsRequired": null,
-          "trials": [],
-          "skills": [],
+          "starsRequired": 18,
+          "trials": [
+            "Feed Pyroprawn to increase stats 3 times.",
+            "Play Marathon Party (use boards x2,000) or Cozy Farm (use Fertilizer x4,000)."
+          ],
+          "skills": [
+            {
+              "name": "Fire Fists",
+              "description": "Quickly throws punches, sometimes inflicting Burn.",
+              "types": [
+                "Burn"
+              ]
+            }
+          ],
           "aura": null,
-          "description": null
+          "description": "Obsessed with training and often trains with [[Capobeetle]]. Kind of clumsy when not training, but Pyroprawn brings a saving-the-world energy everywhere that makes it hard to stay mad."
         },
         {
           "name": "Pyroclobster",
@@ -2641,16 +2919,25 @@
         },
         {
           "name": "Pyroviathan",
-          "rarity": null,
+          "rarity": "Rainbow",
           "image": "Pyroviathan.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Pyroviathan.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Pyroviathan",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
-          "skills": [],
-          "aura": null,
-          "description": null
+          "skills": [
+            {
+              "name": "Blaze Inferno",
+              "description": "Quickly throws punches, sometimes inflicting Burn. Deals more damage to Burning enemies. Pyroviathan carries Aura: Fire whenever on the field.",
+              "types": [
+                "Burn",
+                "ATK Boost"
+              ]
+            }
+          ],
+          "aura": "Fire",
+          "description": "Those fearsome claws wield temperatures that can easily melt steel. Now seen as a hero among Tatari, Pyroviathan has finally learned to tell friend from foe before setting the surroundings ablaze."
         }
       ]
     },
@@ -2740,6 +3027,79 @@
           "image": "Pyrodaemon.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Pyrodaemon.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Pyrodaemon",
+          "evolvesTo": null,
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "Ringtail",
+      "type": "Rock",
+      "role": "Support",
+      "rarity": "Purple",
+      "aura": null,
+      "stages": [
+        {
+          "name": "Ringtail",
+          "rarity": "Purple",
+          "image": "Ringtail.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Ringtail.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Ringtail",
+          "evolvesTo": "Rizzler",
+          "starsRequired": 6,
+          "trials": [
+            "Obtain a total of 50 of the following foods: Cookies, Rock Sugar Rings, Gem Tacos, or Stone Cakes (any combination)."
+          ],
+          "skills": [
+            {
+              "name": "Bushy Debut",
+              "description": "Orders Lackeys to continuously deal AoE damage. After Lackeys return, they provide healing and Vigilante: ATK Boost to allies within a small area.",
+              "types": [
+                "AoE",
+                "Heal",
+                "ATK Boost"
+              ]
+            }
+          ],
+          "aura": null,
+          "description": "Ringtail is an expert at finding things without owners somehow. Cookies left on the bakery counter, fresh fruit from the market... and since everything's shared among four, Ringtail always makes a point to grab a couple extra."
+        },
+        {
+          "name": "Rizzler",
+          "rarity": null,
+          "image": "Rizzler.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Rizzler.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Rizzler",
+          "evolvesTo": "Zorrock",
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        },
+        {
+          "name": "Zorrock",
+          "rarity": null,
+          "image": "Zorrock.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Zorrock.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Zorrock",
+          "evolvesTo": "Phantothief",
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        },
+        {
+          "name": "Phantothief",
+          "rarity": null,
+          "image": "Phantothief.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Phantothief.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Phantothief",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
@@ -2947,7 +3307,7 @@
       "type": "Water",
       "role": "DPS",
       "rarity": "Purple",
-      "aura": null,
+      "aura": "Water",
       "stages": [
         {
           "name": "Sealing",
@@ -3025,16 +3385,26 @@
         },
         {
           "name": "Sealord",
-          "rarity": null,
+          "rarity": "Rainbow",
           "image": "Sealord.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Sealord.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Sealord",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
-          "skills": [],
-          "aura": null,
-          "description": null
+          "skills": [
+            {
+              "name": "Ball Barrage",
+              "description": "Launches 2 bouncing balls that ricochet and inflict Weak. Sealord carries Aura: Water, recovering HP for all allies whenever on the field.",
+              "types": [
+                "Chain",
+                "Weaken",
+                "Heal"
+              ]
+            }
+          ],
+          "aura": "Water",
+          "description": "Every attack is a performance. Sealord doesn't care about winning, as long as there's flowers from fans afterward. And of course, this superstar doesn't need to worry about that hairline anymore."
         }
       ]
     },
@@ -3183,7 +3553,7 @@
       "type": "Fire",
       "role": "DPS",
       "rarity": "Purple",
-      "aura": null,
+      "aura": "Fire",
       "stages": [
         {
           "name": "Shrimpyro",
@@ -3206,16 +3576,27 @@
         },
         {
           "name": "Pyroprawn",
-          "rarity": null,
+          "rarity": "Gold",
           "image": "Pyroprawn.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Pyroprawn.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Pyroprawn",
           "evolvesTo": "Pyroclobster",
-          "starsRequired": null,
-          "trials": [],
-          "skills": [],
+          "starsRequired": 18,
+          "trials": [
+            "Feed Pyroprawn to increase stats 3 times.",
+            "Play Marathon Party (use boards x2,000) or Cozy Farm (use Fertilizer x4,000)."
+          ],
+          "skills": [
+            {
+              "name": "Fire Fists",
+              "description": "Quickly throws punches, sometimes inflicting Burn.",
+              "types": [
+                "Burn"
+              ]
+            }
+          ],
           "aura": null,
-          "description": null
+          "description": "Obsessed with training and often trains with [[Capobeetle]]. Kind of clumsy when not training, but Pyroprawn brings a saving-the-world energy everywhere that makes it hard to stay mad."
         },
         {
           "name": "Pyroclobster",
@@ -3244,16 +3625,25 @@
         },
         {
           "name": "Pyroviathan",
-          "rarity": null,
+          "rarity": "Rainbow",
           "image": "Pyroviathan.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Pyroviathan.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Pyroviathan",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
-          "skills": [],
-          "aura": null,
-          "description": null
+          "skills": [
+            {
+              "name": "Blaze Inferno",
+              "description": "Quickly throws punches, sometimes inflicting Burn. Deals more damage to Burning enemies. Pyroviathan carries Aura: Fire whenever on the field.",
+              "types": [
+                "Burn",
+                "ATK Boost"
+              ]
+            }
+          ],
+          "aura": "Fire",
+          "description": "Those fearsome claws wield temperatures that can easily melt steel. Now seen as a hero among Tatari, Pyroviathan has finally learned to tell friend from foe before setting the surroundings ablaze."
         }
       ]
     },
@@ -3512,7 +3902,7 @@
       "type": "Lightning",
       "role": "Tank",
       "rarity": "Purple",
-      "aura": null,
+      "aura": "Lightning",
       "stages": [
         {
           "name": "Sparkeet",
@@ -3594,16 +3984,27 @@
         },
         {
           "name": "Technocan",
-          "rarity": null,
+          "rarity": "Rainbow",
           "image": "Technocan.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Technocan.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Technocan",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
-          "skills": [],
-          "aura": null,
-          "description": null
+          "skills": [
+            {
+              "name": "Techno Bond",
+              "description": "Gains Charged: DMG Reduction and links allies, granting them Charged: ATK Boost. Linked Lightning allies gain Supercharged: ATK Boost instead. If no allies are nearby, attacks with weak electric currents. Techniocan carries Aura: Lightning whenever on the field.",
+              "types": [
+                "Chain",
+                "ATK Boost",
+                "DMG Reduction",
+                "ATK Speed Boost"
+              ]
+            }
+          ],
+          "aura": "Lightning",
+          "description": "Those dazzling bright feathers always carry a neon shine. Technocan has completely mastered the destructive potential of soundwaves, releasing them at will to instantly shatter enemy defense. Also, they come in handy during concerts, when nicely-timed lightning is all you need to tear off the roof."
         }
       ]
     },
@@ -3744,21 +4145,32 @@
       "id": "Synthhog",
       "type": "Lightning",
       "role": "Specialist",
-      "rarity": null,
+      "rarity": "Gold",
       "aura": "Lightning",
       "stages": [
         {
           "name": "Synthhog",
-          "rarity": null,
+          "rarity": "Gold",
           "image": "Synthhog.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Synthhog.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Synthhog",
           "evolvesTo": "Sonarbat",
-          "starsRequired": null,
-          "trials": [],
-          "skills": [],
+          "starsRequired": 18,
+          "trials": [
+            "Feed Synthhog to increase stats 3 times.",
+            "Play Fishing Contest (use Fishing Rod x2000) or Marathon Party (use skateboard x2000)."
+          ],
+          "skills": [
+            {
+              "name": "Wave Rave",
+              "description": "Inflicts Scouted and Bat: Fragile on enemies over a wide area. When Scouted expires, affected enemies take damage.",
+              "types": [
+                "Fragile"
+              ]
+            }
+          ],
           "aura": null,
-          "description": null
+          "description": "Thanks to those large ears and sensitive nerves, Synthog notices every tiny sound. Still, more often than not, it is the shadow underfoot that sends everything into a panic."
         },
         {
           "name": "Sonarbat",
@@ -3801,21 +4213,31 @@
       "id": "Taptail",
       "type": "Rock",
       "role": "DPS",
-      "rarity": null,
+      "rarity": "Purple",
       "aura": "Rock",
       "stages": [
         {
           "name": "Taptail",
-          "rarity": null,
+          "rarity": "Purple",
           "image": "Taptail.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Taptail.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Taptail",
           "evolvesTo": "Rattlecoil",
-          "starsRequired": null,
-          "trials": [],
-          "skills": [],
+          "starsRequired": 6,
+          "trials": [
+            "Kill 300 Zobos while clearing stages."
+          ],
+          "skills": [
+            {
+              "name": "Karmic Pistol",
+              "description": "Slowly fires a few sound waves, then rapidly fires several.",
+              "types": [
+                "AoE"
+              ]
+            }
+          ],
           "aura": null,
-          "description": null
+          "description": "Tapping the head with a tail mallet is a sure way to accumulate karma and earn forgiveness. Or so Taptail firmly believes, after stealing another Tatari's lunch at least."
         },
         {
           "name": "Rattlecoil",
@@ -3874,7 +4296,7 @@
       "type": "Fire",
       "role": "Specialist",
       "rarity": "Purple",
-      "aura": null,
+      "aura": "Fire",
       "stages": [
         {
           "name": "Tindercub",
@@ -3954,16 +4376,27 @@
         },
         {
           "name": "Saberheart",
-          "rarity": null,
+          "rarity": "Rainbow",
           "image": "Saberheart.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Saberheart.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Saberheart",
           "evolvesTo": null,
           "starsRequired": null,
           "trials": [],
-          "skills": [],
-          "aura": null,
-          "description": null
+          "skills": [
+            {
+              "name": "Searing Strike",
+              "description": "Uses a chi attack to deal AoE damage. Can dash forward and inflict Burn, recovering HP on hit. When in Danger, retreats and meditates to heal over time. Saberheart carries Aura: Fire whenever on the field.",
+              "types": [
+                "AoE",
+                "Heal",
+                "Burn",
+                "ATK Boost"
+              ]
+            }
+          ],
+          "aura": "Fire",
+          "description": "Without any internal meditation, Saberheart's mind has long since been tempered to perfection through countless trials. That powerful, blazing flame can burn through the darkness at will, unleashing a flurry of fiery butterflies dancing through the air."
         }
       ]
     },
@@ -4259,6 +4692,47 @@
       ]
     },
     {
+      "id": "Wobbler",
+      "type": "Lightning",
+      "role": "DPS",
+      "rarity": "Blue",
+      "aura": null,
+      "stages": [
+        {
+          "name": "Wobbler",
+          "rarity": "Blue",
+          "image": "Wobbler.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Wobbler.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Wobbler",
+          "evolvesTo": "Boltskipper",
+          "starsRequired": 6,
+          "trials": [],
+          "skills": [
+            {
+              "name": "Bolt Orb",
+              "description": "Fires and electric orb.",
+              "types": []
+            }
+          ],
+          "aura": null,
+          "description": "Ready, aim, and bolt! That's all Wobbler needs to take down the next [[Zobos|Zobo]] with precision!"
+        },
+        {
+          "name": "Boltskipper",
+          "rarity": null,
+          "image": "Boltskipper.png",
+          "imageUrl": "https://clashofcritters.wiki.gg/images/Boltskipper.png",
+          "wiki": "https://clashofcritters.wiki.gg/wiki/Boltskipper",
+          "evolvesTo": null,
+          "starsRequired": null,
+          "trials": [],
+          "skills": [],
+          "aura": null,
+          "description": null
+        }
+      ]
+    },
+    {
       "id": "Zaplet",
       "type": "Lightning",
       "role": "Specialist",
@@ -4286,16 +4760,27 @@
         },
         {
           "name": "Synthhog",
-          "rarity": null,
+          "rarity": "Gold",
           "image": "Synthhog.png",
           "imageUrl": "https://clashofcritters.wiki.gg/images/Synthhog.png",
           "wiki": "https://clashofcritters.wiki.gg/wiki/Synthhog",
           "evolvesTo": "Sonarbat",
-          "starsRequired": null,
-          "trials": [],
-          "skills": [],
+          "starsRequired": 18,
+          "trials": [
+            "Feed Synthhog to increase stats 3 times.",
+            "Play Fishing Contest (use Fishing Rod x2000) or Marathon Party (use skateboard x2000)."
+          ],
+          "skills": [
+            {
+              "name": "Wave Rave",
+              "description": "Inflicts Scouted and Bat: Fragile on enemies over a wide area. When Scouted expires, affected enemies take damage.",
+              "types": [
+                "Fragile"
+              ]
+            }
+          ],
           "aura": null,
-          "description": null
+          "description": "Thanks to those large ears and sensitive nerves, Synthog notices every tiny sound. Still, more often than not, it is the shadow underfoot that sends everything into a panic."
         },
         {
           "name": "Sonarbat",
